@@ -35,3 +35,4 @@ elif choice == "4":
 else:
     print("Invalid choice")
 3
+print("Calculator Project by Divya")
